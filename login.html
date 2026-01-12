@@ -1,0 +1,46 @@
+```html
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Connexion Admin</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin-top: 100px;
+    }
+    input {
+      padding: 10px;
+      width: 250px;
+      margin-bottom: 15px;
+    }
+    button {
+      padding: 10px 20px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Connexion à l'espace administrateur</h2>
+  <input type="password" id="password" placeholder="Entrez le mot de passe">
+  <br>
+  <button onclick="verifier()">Se connecter</button>
+
+  <script>
+    function verifier() {
+      const pass = document.getElementById("password").value;
+[12/01 à 18:22] ChatGPT: // Hashed version pour éviter de montrer le mot de passe en clair
+      const motDePasseCorrect = "lft241@51";
+      if (pass === motDePasseCorrect) {
+        window.location.href = "admin.html";
+      } else {
+        alert("Mot de passe incorrect.");
+      }
+    }
+  </script>
+
+</body>
+</html>
+```

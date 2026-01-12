@@ -1,0 +1,79 @@
+---
+
+```html
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin - Modifier les codes</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #fce4ec;
+      padding: 20px;
+      text-align: center;
+    }
+    h1 {
+      color: #ad1457;
+    }
+    form {
+      background-color: #f8bbd0;
+      padding: 20px;
+      border-radius: 10px;
+      display: inline-block;
+      margin-top: 20px;
+    }
+    input, button {
+      display: block;
+      width: 100%;
+      margin: 10px 0;
+      padding: 10px;
+      font-size: 16px;
+    }
+    button {
+      background-color: #ad1457;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #880e4f;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>🔒 Espace Admin</h1>
+  <p>Modifier les codes d’accès</p>
+
+  <form onsubmit="saveCodes(); return false;">
+    <label>Code Journalier</label>
+    <input type="text" id="dailyCode" required>
+
+    <label>Code Hebdomadaire</label>
+    <input type="text" id="weeklyCode" required>
+[12/01 à 18:13] ChatGPT: <label>Code Mensuel</label>
+    <input type="text" id="monthlyCode" required>
+
+    <button type="submit">Enregistrer</button>
+  </form>
+
+  <script>
+    function saveCodes() {
+      const daily = document.getElementById("dailyCode").value;
+      const weekly = document.getElementById("weeklyCode").value;
+      const monthly = document.getElementById("monthlyCode").value;
+
+      // Enregistre localement (exemple simple)
+      localStorage.setItem("code_journalier", daily);
+      localStorage.setItem("code_hebdo", weekly);
+      localStorage.setItem("code_mensuel", monthly);
+
+      alert("Codes enregistrés !");
+    }
+  </script>
+
+</body>
+</html>
+```
